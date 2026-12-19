@@ -6,7 +6,7 @@ packets:
     subId: 0x0
     inherit: CPkt
     fields:
-      - type: u64
+      - type: avatar_id
       - name: msgType
         type:
           name: u32

@@ -8,15 +8,19 @@ packets:
     fields:
       - type: avatar_id
       - type: u8
+        name: commandId
       - type: nativeparam
+        name: command
   oaCommunityPktBase:
     id: 0 # No real id. oaCommunityPktBase is only ever used as base for other packets
     subId: 0
     inherit: CPkt
     fields:
       - type: uuid
+        name: zone
       - type: cstring
       - type: nativeparam
+        name: command
       - type: u32
   oaPktClusterClientToCommunication:
     id: 0x8c
